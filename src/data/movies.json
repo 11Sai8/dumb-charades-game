@@ -1,0 +1,145 @@
+[
+  {
+    "id": "bolly_001",
+    "title": "3 Idiots",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Aamir Khan",
+      "leadActress": "Kareena Kapoor",
+      "clue": "Engineering college life, virus principal, and all is well"
+    }
+  },
+  {
+    "id": "bolly_002",
+    "title": "Gangs of Wasseypur",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Manoj Bajpayee",
+      "leadActress": "Richa Chadha",
+      "clue": "Coal mafia rivalry spanning three generations"
+    }
+  },
+  {
+    "id": "bolly_003",
+    "title": "Tumbbad",
+    "industry": "Bollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Sohum Shah",
+      "leadActress": "None",
+      "clue": "A cursed goddess of greed and a hidden gold chamber"
+    }
+  },
+  {
+    "id": "tolly_001",
+    "title": "Baahubali: The Beginning",
+    "industry": "Tollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Prabhas",
+      "leadActress": "Anushka Shetty",
+      "clue": "Mahishmati kingdom and the iconic waterfall climb"
+    }
+  },
+  {
+    "id": "tolly_002",
+    "title": "RRR",
+    "industry": "Tollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "NTR Jr. & Ram Charan",
+      "leadActress": "Alia Bhatt",
+      "clue": "Fire and Water revolutionaries team up against British rule"
+    }
+  },
+  {
+    "id": "tolly_003",
+    "title": "Agent Sai Srinivasa Athreya",
+    "industry": "Tollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Naveen Polishetty",
+      "leadActress": "Shruti Sharma",
+      "clue": "Nellore detective solves an unclaimed dead bodies mystery"
+    }
+  },
+  {
+    "id": "tolly_004",
+    "title": "Mathu Vadalara",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Sri Simha",
+      "leadActress": "None",
+      "clue": "Delivery boys trapped in an apartment after an unexpected flat death"
+    }
+  },
+  {
+    "id": "kolly_001",
+    "title": "Vikram",
+    "industry": "Kollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Kamal Haasan",
+      "leadActress": "None",
+      "clue": "Black ops commander targeting a drug cartel with heavy guns"
+    }
+  },
+  {
+    "id": "kolly_002",
+    "title": "Super Deluxe",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Vijay Sethupathi",
+      "leadActress": "Samantha",
+      "clue": "Four parallel dark-comedy stories in Chennai across a single day"
+    }
+  },
+  {
+    "id": "kolly_003",
+    "title": "Aayirathil Oruvan",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Karthi",
+      "leadActress": "Reemma Sen",
+      "clue": "Archaeological expedition to find the lost Chola kingdom"
+    }
+  },
+  {
+    "id": "holly_001",
+    "title": "Avengers: Endgame",
+    "industry": "Hollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Robert Downey Jr.",
+      "leadActress": "Scarlett Johansson",
+      "clue": "Time heist to collect infinity stones and defeat Thanos"
+    }
+  },
+  {
+    "id": "holly_002",
+    "title": "Inception",
+    "industry": "Hollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Leonardo DiCaprio",
+      "leadActress": "Marion Cotillard",
+      "clue": "Stealing secrets by entering dreams within dreams"
+    }
+  },
+  {
+    "id": "holly_003",
+    "title": "Memento",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Guy Pearce",
+      "leadActress": "Carrie-Anne Moss",
+      "clue": "Man with short-term memory loss uses polaroids and tattoos told in reverse"
+    }
+  }
+]
