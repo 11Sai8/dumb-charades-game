@@ -1,145 +1,883 @@
 [
   {
-    "id": "bolly_001",
-    "title": "3 Idiots",
+    "id": "bolly_011",
+    "title": "PK",
     "industry": "Bollywood",
     "difficulty": "Easy",
     "hints": {
       "leadActor": "Aamir Khan",
-      "leadActress": "Kareena Kapoor",
-      "clue": "Engineering college life, virus principal, and all is well"
+      "leadActress": "Anushka Sharma",
+      "clue": "An alien loses his remote and questions human beliefs and religions"
     }
   },
   {
-    "id": "bolly_002",
-    "title": "Gangs of Wasseypur",
+    "id": "bolly_012",
+    "title": "Lagaan",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Aamir Khan",
+      "leadActress": "Gracy Singh",
+      "clue": "Villagers challenge British officers to a cricket match to avoid paying tax"
+    }
+  },
+  {
+    "id": "bolly_013",
+    "title": "Munna Bhai M.B.B.S.",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Sanjay Dutt",
+      "leadActress": "Gracy Singh",
+      "clue": "A gangster joins medical college to fulfill his father's dream"
+    }
+  },
+  {
+    "id": "bolly_014",
+    "title": "Chak De! India",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Shah Rukh Khan",
+      "leadActress": "Vidya Malvade",
+      "clue": "Disgraced hockey player coaches the Indian women's national team"
+    }
+  },
+  {
+    "id": "bolly_015",
+    "title": "Zindagi Na Milegi Dobara",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Hrithik Roshan",
+      "leadActress": "Katrina Kaif",
+      "clue": "Three friends go on a life-changing bachelor road trip across Spain"
+    }
+  },
+  {
+    "id": "bolly_016",
+    "title": "Barfi!",
     "industry": "Bollywood",
     "difficulty": "Medium",
     "hints": {
-      "leadActor": "Manoj Bajpayee",
-      "leadActress": "Richa Chadha",
-      "clue": "Coal mafia rivalry spanning three generations"
+      "leadActor": "Ranbir Kapoor",
+      "leadActress": "Priyanka Chopra",
+      "clue": "A mute and deaf man finds love beyond society's expectations"
     }
   },
   {
-    "id": "bolly_003",
-    "title": "Tumbbad",
+    "id": "bolly_017",
+    "title": "Queen",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Rajkummar Rao",
+      "leadActress": "Kangana Ranaut",
+      "clue": "A woman travels alone on her honeymoon after her wedding is called off"
+    }
+  },
+  {
+    "id": "bolly_018",
+    "title": "Rockstar",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Ranbir Kapoor",
+      "leadActress": "Nargis Fakhri",
+      "clue": "A struggling singer believes heartbreak is the key to becoming a legend"
+    }
+  },
+  {
+    "id": "bolly_019",
+    "title": "Drishyam",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Ajay Devgn",
+      "leadActress": "Shriya Saran",
+      "clue": "A cable TV operator uses movie knowledge to protect his family from police"
+    }
+  },
+  {
+    "id": "bolly_020",
+    "title": "Bhool Bhulaiyaa",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Akshay Kumar",
+      "leadActress": "Vidya Balan",
+      "clue": "A psychiatrist investigates mysterious events inside an old palace"
+    }
+  },
+  {
+    "id": "bolly_011",
+    "title": "PK",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Aamir Khan",
+      "leadActress": "Anushka Sharma",
+      "clue": "An alien loses his remote and questions human beliefs and religions"
+    }
+  },
+  {
+    "id": "bolly_012",
+    "title": "Lagaan",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Aamir Khan",
+      "leadActress": "Gracy Singh",
+      "clue": "Villagers challenge British officers to a cricket match to avoid paying tax"
+    }
+  },
+  {
+    "id": "bolly_013",
+    "title": "Munna Bhai M.B.B.S.",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Sanjay Dutt",
+      "leadActress": "Gracy Singh",
+      "clue": "A gangster joins medical college to fulfill his father's dream"
+    }
+  },
+  {
+    "id": "bolly_014",
+    "title": "Chak De! India",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Shah Rukh Khan",
+      "leadActress": "Vidya Malvade",
+      "clue": "Disgraced hockey player coaches the Indian women's national team"
+    }
+  },
+  {
+    "id": "bolly_015",
+    "title": "Zindagi Na Milegi Dobara",
+    "industry": "Bollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Hrithik Roshan",
+      "leadActress": "Katrina Kaif",
+      "clue": "Three friends go on a life-changing bachelor road trip across Spain"
+    }
+  },
+  {
+    "id": "bolly_016",
+    "title": "Barfi!",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Ranbir Kapoor",
+      "leadActress": "Priyanka Chopra",
+      "clue": "A mute and deaf man finds love beyond society's expectations"
+    }
+  },
+  {
+    "id": "bolly_017",
+    "title": "Queen",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Rajkummar Rao",
+      "leadActress": "Kangana Ranaut",
+      "clue": "A woman travels alone on her honeymoon after her wedding is called off"
+    }
+  },
+  {
+    "id": "bolly_018",
+    "title": "Rockstar",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Ranbir Kapoor",
+      "leadActress": "Nargis Fakhri",
+      "clue": "A struggling singer believes heartbreak is the key to becoming a legend"
+    }
+  },
+  {
+    "id": "bolly_019",
+    "title": "Drishyam",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Ajay Devgn",
+      "leadActress": "Shriya Saran",
+      "clue": "A cable TV operator uses movie knowledge to protect his family from police"
+    }
+  },
+  {
+    "id": "bolly_020",
+    "title": "Bhool Bhulaiyaa",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Akshay Kumar",
+      "leadActress": "Vidya Balan",
+      "clue": "A psychiatrist investigates mysterious events inside an old palace"
+    }
+  },
+
+  {
+    "id": "bolly_021",
+    "title": "Swades",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Shah Rukh Khan",
+      "leadActress": "Gayatri Joshi",
+      "clue": "A NASA scientist returns to his village and transforms it with electricity"
+    }
+  },
+  {
+    "id": "bolly_022",
+    "title": "Article 15",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Ayushmann Khurrana",
+      "leadActress": "Isha Talwar",
+      "clue": "An IPS officer uncovers caste discrimination while investigating missing girls"
+    }
+  },
+  {
+    "id": "bolly_023",
+    "title": "Don",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Shah Rukh Khan",
+      "leadActress": "Priyanka Chopra",
+      "clue": "A lookalike replaces a notorious underworld kingpin after an unexpected death"
+    }
+  },
+  {
+    "id": "bolly_024",
+    "title": "Kabir Singh",
+    "industry": "Bollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Shahid Kapoor",
+      "leadActress": "Kiara Advani",
+      "clue": "A brilliant surgeon spirals into self-destruction after losing the love of his life"
+    }
+  },
+  {
+    "id": "bolly_025",
+    "title": "Kaminey",
     "industry": "Bollywood",
     "difficulty": "Hard",
     "hints": {
-      "leadActor": "Sohum Shah",
-      "leadActress": "None",
-      "clue": "A cursed goddess of greed and a hidden gold chamber"
+      "leadActor": "Shahid Kapoor",
+      "leadActress": "Priyanka Chopra",
+      "clue": "Twin brothers with speech disorders become trapped in a world of drugs and gangsters"
     }
   },
   {
-    "id": "tolly_001",
-    "title": "Baahubali: The Beginning",
+    "id": "bolly_026",
+    "title": "Haider",
+    "industry": "Bollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Shahid Kapoor",
+      "leadActress": "Shraddha Kapoor",
+      "clue": "A modern adaptation of Hamlet set amid conflict in Kashmir"
+    }
+  },
+  {
+    "id": "bolly_027",
+    "title": "Talvar",
+    "industry": "Bollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Irrfan Khan",
+      "leadActress": "Konkona Sen Sharma",
+      "clue": "An investigator examines contradictory theories surrounding a shocking double murder"
+    }
+  },
+  {
+    "id": "bolly_028",
+    "title": "Masaan",
+    "industry": "Bollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Vicky Kaushal",
+      "leadActress": "Richa Chadha",
+      "clue": "Two emotional journeys unfold along the ghats of Varanasi"
+    }
+  },
+  {
+    "id": "bolly_029",
+    "title": "Black Friday",
+    "industry": "Bollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Kay Kay Menon",
+      "leadActress": "None",
+      "clue": "A gritty investigation into the 1993 Mumbai serial bomb blasts"
+    }
+  },
+  {
+    "id": "bolly_030",
+    "title": "Udaan",
+    "industry": "Bollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Rajat Barmecha",
+      "leadActress": "None",
+      "clue": "A teenager dreams of becoming a writer while living under his strict father"
+    }
+  },
+  {
+    "id": "tolly_021",
+    "title": "Virupaksha",
     "industry": "Tollywood",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Sai Dharam Tej",
+      "leadActress": "Samyuktha Menon",
+      "clue": "A mysterious series of deaths haunt a village believed to be cursed by black magic"
+    }
+  },
+  {
+    "id": "tolly_022",
+    "title": "Kshanam",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Adivi Sesh",
+      "leadActress": "Adah Sharma",
+      "clue": "An NRI returns to India to investigate the disappearance of a little girl"
+    }
+  },
+  {
+    "id": "tolly_023",
+    "title": "Brochevarevarura",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Sree Vishnu",
+      "leadActress": "Nivetha Thomas",
+      "clue": "A kidnapping gone wrong connects the lives of several college students"
+    }
+  },
+  {
+    "id": "tolly_024",
+    "title": "Cinema Bandi",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Vikas Vasishta",
+      "leadActress": "Sindhu Sreenivasa Murthy",
+      "clue": "A village auto driver discovers an expensive camera and dreams of making a movie"
+    }
+  },
+  {
+    "id": "tolly_025",
+    "title": "Vedam",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Allu Arjun",
+      "leadActress": "Anushka Shetty",
+      "clue": "Five strangers from different walks of life cross paths at a hospital"
+    }
+  },
+  {
+    "id": "tolly_026",
+    "title": "Leader",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Rana Daggubati",
+      "leadActress": "Richa Gangopadhyay",
+      "clue": "A young politician becomes Chief Minister and fights corruption from within"
+    }
+  },
+  {
+    "id": "tolly_027",
+    "title": "Salaar: Part 1 – Ceasefire",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
     "hints": {
       "leadActor": "Prabhas",
-      "leadActress": "Anushka Shetty",
-      "clue": "Mahishmati kingdom and the iconic waterfall climb"
+      "leadActress": "Shruti Haasan",
+      "clue": "Two childhood friends become rivals in the violent kingdom of Khansaar"
     }
   },
   {
-    "id": "tolly_002",
-    "title": "RRR",
-    "industry": "Tollywood",
-    "difficulty": "Easy",
-    "hints": {
-      "leadActor": "NTR Jr. & Ram Charan",
-      "leadActress": "Alia Bhatt",
-      "clue": "Fire and Water revolutionaries team up against British rule"
-    }
-  },
-  {
-    "id": "tolly_003",
-    "title": "Agent Sai Srinivasa Athreya",
-    "industry": "Tollywood",
-    "difficulty": "Medium",
-    "hints": {
-      "leadActor": "Naveen Polishetty",
-      "leadActress": "Shruti Sharma",
-      "clue": "Nellore detective solves an unclaimed dead bodies mystery"
-    }
-  },
-  {
-    "id": "tolly_004",
-    "title": "Mathu Vadalara",
+    "id": "tolly_028",
+    "title": "Kalki 2898 AD",
     "industry": "Tollywood",
     "difficulty": "Hard",
     "hints": {
-      "leadActor": "Sri Simha",
-      "leadActress": "None",
-      "clue": "Delivery boys trapped in an apartment after an unexpected flat death"
+      "leadActor": "Prabhas",
+      "leadActress": "Deepika Padukone",
+      "clue": "A futuristic bounty hunter becomes part of a mission tied to an ancient prophecy"
     }
   },
   {
-    "id": "kolly_001",
-    "title": "Vikram",
+    "id": "tolly_029",
+    "title": "Pelli Choopulu",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Vijay Deverakonda",
+      "leadActress": "Ritu Varma",
+      "clue": "An arranged marriage meeting unexpectedly turns into a food startup partnership"
+    }
+  },
+  {
+    "id": "tolly_030",
+    "title": "Jathi Ratnalu",
+    "industry": "Tollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Naveen Polishetty",
+      "leadActress": "Faria Abdullah",
+      "clue": "Three carefree friends land in jail after getting involved in a politician's murder case"
+    }
+  },
+  {
+    "id": "kolly_011",
+    "title": "Leo",
     "industry": "Kollywood",
     "difficulty": "Easy",
     "hints": {
-      "leadActor": "Kamal Haasan",
-      "leadActress": "None",
-      "clue": "Black ops commander targeting a drug cartel with heavy guns"
+      "leadActor": "Vijay",
+      "leadActress": "Trisha",
+      "clue": "A peaceful café owner is hunted by gangsters who believe he is their long-lost relative"
     }
   },
   {
-    "id": "kolly_002",
-    "title": "Super Deluxe",
+    "id": "kolly_012",
+    "title": "Master",
+    "industry": "Kollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Vijay",
+      "leadActress": "Malavika Mohanan",
+      "clue": "An alcoholic professor is sent to a juvenile home controlled by a ruthless criminal"
+    }
+  },
+  {
+    "id": "kolly_013",
+    "title": "Jai Bhim",
+    "industry": "Kollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Suriya",
+      "leadActress": "Lijomol Jose",
+      "clue": "A lawyer fights for justice after a tribal man disappears in police custody"
+    }
+  },
+  {
+    "id": "kolly_014",
+    "title": "Soorarai Pottru",
+    "industry": "Kollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Suriya",
+      "leadActress": "Aparna Balamurali",
+      "clue": "A determined entrepreneur dreams of making air travel affordable for everyone"
+    }
+  },
+  {
+    "id": "kolly_015",
+    "title": "Ghilli",
+    "industry": "Kollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Vijay",
+      "leadActress": "Trisha",
+      "clue": "A kabaddi player rescues a young woman from a dangerous faction leader"
+    }
+  },
+  {
+    "id": "kolly_016",
+    "title": "Asuran",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Dhanush",
+      "leadActress": "Manju Warrier",
+      "clue": "A farmer protects his family after a land dispute turns deadly"
+    }
+  },
+  {
+    "id": "kolly_017",
+    "title": "Karnan",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Dhanush",
+      "leadActress": "Rajisha Vijayan",
+      "clue": "A fearless young man fights against oppression in his neglected village"
+    }
+  },
+  {
+    "id": "kolly_018",
+    "title": "Ratsasan",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Vishnu Vishal",
+      "leadActress": "Amala Paul",
+      "clue": "A police officer hunts a serial killer targeting school girls"
+    }
+  },
+  {
+    "id": "kolly_019",
+    "title": "Sivaji",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Rajinikanth",
+      "leadActress": "Shriya Saran",
+      "clue": "A wealthy software architect wages war against black money and corruption"
+    }
+  },
+  {
+    "id": "kolly_020",
+    "title": "Anniyan",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Vikram",
+      "leadActress": "Sadha",
+      "clue": "A man with multiple personalities punishes people who break the law"
+    }
+  },
+  {
+    "id": "kolly_021",
+    "title": "Thuppakki",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Vijay",
+      "leadActress": "Kajal Aggarwal",
+      "clue": "An army intelligence officer uncovers a sleeper cell terrorist network during his vacation"
+    }
+  },
+  {
+    "id": "kolly_022",
+    "title": "Vikram Vedha",
+    "industry": "Kollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "R. Madhavan & Vijay Sethupathi",
+      "leadActress": "Shraddha Srinath",
+      "clue": "A notorious gangster surrenders voluntarily and narrates moral dilemmas to a police officer"
+    }
+  },
+  {
+    "id": "kolly_023",
+    "title": "96",
     "industry": "Kollywood",
     "difficulty": "Medium",
     "hints": {
       "leadActor": "Vijay Sethupathi",
-      "leadActress": "Samantha",
-      "clue": "Four parallel dark-comedy stories in Chennai across a single day"
+      "leadActress": "Trisha",
+      "clue": "Two high school sweethearts reunite decades later at their school reunion"
     }
   },
   {
-    "id": "kolly_003",
-    "title": "Aayirathil Oruvan",
+    "id": "kolly_024",
+    "title": "Pudhupettai",
     "industry": "Kollywood",
     "difficulty": "Hard",
     "hints": {
-      "leadActor": "Karthi",
-      "leadActress": "Reemma Sen",
-      "clue": "Archaeological expedition to find the lost Chola kingdom"
+      "leadActor": "Dhanush",
+      "leadActress": "Sneha",
+      "clue": "A runaway teenager rises through the ranks of Chennai's underworld"
     }
   },
   {
-    "id": "holly_001",
-    "title": "Avengers: Endgame",
+    "id": "kolly_025",
+    "title": "Visaranai",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Attakathi Dinesh",
+      "leadActress": "None",
+      "clue": "Migrant workers are falsely accused and brutally interrogated by the police"
+    }
+  },
+  {
+    "id": "kolly_026",
+    "title": "Pizza",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Vijay Sethupathi",
+      "leadActress": "Remya Nambeesan",
+      "clue": "A pizza delivery boy experiences terrifying supernatural events during one delivery"
+    }
+  },
+  {
+    "id": "kolly_027",
+    "title": "Por Thozhil",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Ashok Selvan & Sarath Kumar",
+      "leadActress": "Nikhila Vimal",
+      "clue": "A rookie police officer teams up with a veteran detective to catch a serial killer"
+    }
+  },
+  {
+    "id": "kolly_028",
+    "title": "Mandela",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Yogi Babu",
+      "leadActress": "Sheela Rajkumar",
+      "clue": "A village barber's single vote decides the outcome of a bitter local election"
+    }
+  },
+  {
+    "id": "kolly_029",
+    "title": "Vaaranam Aayiram",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Suriya",
+      "leadActress": "Sameera Reddy",
+      "clue": "A son reflects on his extraordinary bond with his father across different stages of life"
+    }
+  },
+  {
+    "id": "kolly_030",
+    "title": "Aruvi",
+    "industry": "Kollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "None",
+      "leadActress": "Aditi Balan",
+      "clue": "A young woman confronts society through an intense live television hostage incident"
+    }
+  },
+  {
+    "id": "holly_011",
+    "title": "Avatar",
     "industry": "Hollywood",
     "difficulty": "Easy",
     "hints": {
-      "leadActor": "Robert Downey Jr.",
-      "leadActress": "Scarlett Johansson",
-      "clue": "Time heist to collect infinity stones and defeat Thanos"
+      "leadActor": "Sam Worthington",
+      "leadActress": "Zoe Saldana",
+      "clue": "A disabled marine enters the world of Pandora using a genetically engineered body"
     }
   },
   {
-    "id": "holly_002",
-    "title": "Inception",
+    "id": "holly_012",
+    "title": "The Shawshank Redemption",
+    "industry": "Hollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Tim Robbins",
+      "leadActress": "None",
+      "clue": "A banker wrongly imprisoned patiently plans his escape over many years"
+    }
+  },
+  {
+    "id": "holly_013",
+    "title": "Forrest Gump",
+    "industry": "Hollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Tom Hanks",
+      "leadActress": "Robin Wright",
+      "clue": "A simple man unknowingly witnesses and influences major moments in American history"
+    }
+  },
+  {
+    "id": "holly_014",
+    "title": "Gladiator",
+    "industry": "Hollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Russell Crowe",
+      "leadActress": "Connie Nielsen",
+      "clue": "A betrayed Roman general seeks revenge inside the Colosseum"
+    }
+  },
+  {
+    "id": "holly_015",
+    "title": "Oppenheimer",
+    "industry": "Hollywood",
+    "difficulty": "Easy",
+    "hints": {
+      "leadActor": "Cillian Murphy",
+      "leadActress": "Emily Blunt",
+      "clue": "The physicist behind the Manhattan Project struggles with the consequences of his creation"
+    }
+  },
+  {
+    "id": "holly_016",
+    "title": "Fight Club",
     "industry": "Hollywood",
     "difficulty": "Medium",
     "hints": {
-      "leadActor": "Leonardo DiCaprio",
-      "leadActress": "Marion Cotillard",
-      "clue": "Stealing secrets by entering dreams within dreams"
+      "leadActor": "Brad Pitt",
+      "leadActress": "Helena Bonham Carter",
+      "clue": "An insomniac office worker starts an underground club with a mysterious soap salesman"
     }
   },
   {
-    "id": "holly_003",
-    "title": "Memento",
+    "id": "holly_017",
+    "title": "The Godfather",
+    "industry": "Hollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Marlon Brando & Al Pacino",
+      "leadActress": "Diane Keaton",
+      "clue": "The reluctant son of a mafia boss slowly becomes the family's new leader"
+    }
+  },
+  {
+    "id": "holly_018",
+    "title": "Dune",
+    "industry": "Hollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Timothée Chalamet",
+      "leadActress": "Zendaya",
+      "clue": "A young noble fights for survival on the galaxy's most valuable desert planet"
+    }
+  },
+  {
+    "id": "holly_019",
+    "title": "Mad Max: Fury Road",
+    "industry": "Hollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Tom Hardy",
+      "leadActress": "Charlize Theron",
+      "clue": "A high-speed chase across a post-apocalyptic wasteland to escape a tyrant"
+    }
+  },
+  {
+    "id": "holly_020",
+    "title": "The Green Mile",
+    "industry": "Hollywood",
+    "difficulty": "Medium",
+    "hints": {
+      "leadActor": "Tom Hanks",
+      "leadActress": "None",
+      "clue": "Death row guards encounter a prisoner with extraordinary healing powers"
+    }
+  },
+  {
+    "id": "holly_021",
+    "title": "Se7en",
     "industry": "Hollywood",
     "difficulty": "Hard",
     "hints": {
-      "leadActor": "Guy Pearce",
-      "leadActress": "Carrie-Anne Moss",
-      "clue": "Man with short-term memory loss uses polaroids and tattoos told in reverse"
+      "leadActor": "Brad Pitt & Morgan Freeman",
+      "leadActress": "Gwyneth Paltrow",
+      "clue": "Two detectives hunt a serial killer whose crimes are based on the seven deadly sins"
+    }
+  },
+  {
+    "id": "holly_022",
+    "title": "Gone Girl",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Ben Affleck",
+      "leadActress": "Rosamund Pike",
+      "clue": "A husband's life falls apart after his wife mysteriously disappears on their anniversary"
+    }
+  },
+  {
+    "id": "holly_023",
+    "title": "The Sixth Sense",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Bruce Willis",
+      "leadActress": "Olivia Williams",
+      "clue": "A young boy claims he can see and communicate with dead people"
+    }
+  },
+  {
+    "id": "holly_024",
+    "title": "The Departed",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Leonardo DiCaprio & Matt Damon",
+      "leadActress": "Vera Farmiga",
+      "clue": "An undercover cop and a mole inside the police race to expose each other"
+    }
+  },
+  {
+    "id": "holly_025",
+    "title": "Django Unchained",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Jamie Foxx",
+      "leadActress": "Kerry Washington",
+      "clue": "A freed slave teams up with a bounty hunter to rescue his wife"
+    }
+  },
+  {
+    "id": "holly_026",
+    "title": "Inglourious Basterds",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Brad Pitt",
+      "leadActress": "Mélanie Laurent",
+      "clue": "A group of Jewish-American soldiers plots revenge against Nazi leaders during World War II"
+    }
+  },
+  {
+    "id": "holly_027",
+    "title": "No Country for Old Men",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Josh Brolin & Javier Bardem",
+      "leadActress": "Kelly Macdonald",
+      "clue": "A hunter finds a suitcase full of money and is relentlessly pursued by a ruthless killer"
+    }
+  },
+  {
+    "id": "holly_028",
+    "title": "Whiplash",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Miles Teller",
+      "leadActress": "Melissa Benoist",
+      "clue": "A gifted drummer is pushed to his limits by a brutally demanding music instructor"
+    }
+  },
+  {
+    "id": "holly_029",
+    "title": "Prisoners",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Hugh Jackman & Jake Gyllenhaal",
+      "leadActress": "Maria Bello",
+      "clue": "Two families search desperately after their daughters vanish on Thanksgiving"
+    }
+  },
+  {
+    "id": "holly_030",
+    "title": "The Social Network",
+    "industry": "Hollywood",
+    "difficulty": "Hard",
+    "hints": {
+      "leadActor": "Jesse Eisenberg",
+      "leadActress": "Rooney Mara",
+      "clue": "The rise of the world's largest social networking platform begins in a Harvard dorm room"
     }
   }
-]
+]	
